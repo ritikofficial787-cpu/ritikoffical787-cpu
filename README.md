@@ -33,8 +33,6 @@ I'm Ritik Singh, a Fullstack developer from 🇮🇳 Rajkot, India.
 ![](https://github-profile-trophy.vercel.app/?username=ritikofficial787-cpu&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ritikofficial787-cpu&limit=5&theme=dark&combine_all_yearly_contributions=true)
----
+
 ![](https://komarev.com/ghpvc/?username=ritikofficial787-cpu&icon=0&color=0)
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
