@@ -1,7 +1,7 @@
 # 🤓 Hey! Nice to see you.
 
 Welcome to my page! 
-I'm Ritik Singh, a Fullstack developer from 🇮🇳 Rajkot, India.
+I'm Ritik Singh, a Fullstack developer from  Gujarat, India.
 * 🎯 **Email me:** ✉️ (ritikofficial787@gmail.com) 👈  //For Collaboration/ Project or Anything Else
 
 ---
